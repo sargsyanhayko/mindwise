@@ -1,0 +1,15 @@
+# Node/Vite
+node_modules/
+dist/
+.vite/
+vite.cache/
+
+# локальная база и сиды/дампы
+app.db
+*.sqlite*
+*.db-*
+
+# env и локальные конфиги
+.env
+.env.*
+!.env.example
